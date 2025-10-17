@@ -20,7 +20,7 @@ Application Android (Java) de suivi d'activité sportive avec :
 1. Cloner le projet
 ```bash
 git clone <URL_DU_DEPOT>
-cd FitTrackPro2
+cd FitTrackPro
 ```
 2. Ouvrir dans Android Studio
 3. Laisser Gradle synchroniser (utilise `gradle/libs.versions.toml` et `build.gradle.kts`)
@@ -96,14 +96,3 @@ app/
       layout/
       values/
 ```
-
-## Remarques importantes
-- Sécurité: évitez de committer vos clés API. Préférez `local.properties` ou `BuildConfig`/`gradle` pour l’injection de secrets. Ici, la clé RapidAPI est en dur à remplacer localement.
-- Capteur de pas: fonctionnement optimal sur appareil physique. Les émulateurs ne reportent pas ce capteur.
-- Localisation: assurez-vous d’activer le GPS et d’accorder la permission.
-
-## Tests
-- Exemples de tests instrumentés et unitaires présents sous `app/src/androidTest` et `app/src/test`.
-
-## Licence
-Ajoutez la licence de votre choix (MIT/Apache-2.0, etc.).
